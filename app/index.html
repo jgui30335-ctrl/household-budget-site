@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>家计簿 · 家庭预算管家</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="src/main.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/"><span class="brand-mark">账</span><span data-household>家计簿</span></a>
+  <nav class="nav" aria-label="主导航">
+    <a class="nav-link" data-route="dashboard" href="#/">总览</a>
+    <a class="nav-link" data-route="transactions" href="#/transactions">记账</a>
+    <a class="nav-link" data-route="budgets" href="#/budgets">预算</a>
+    <a class="nav-link" data-route="reports" href="#/reports">报表</a>
+    <a class="nav-link" data-route="settings" href="#/settings">设置</a>
+  </nav>
+</header>
+<main id="app" class="page"></main>
+<footer class="foot">家计簿 · 一家人的钱，花得明白。数据只存在这台设备的浏览器里，不上传到任何地方。</footer>
+</body>
+</html>
